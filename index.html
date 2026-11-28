@@ -4,16 +4,79 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Daily Over</title>
-    <meta name="description" content="A daily cricket trivia game. Six balls, one over, find the rare answers." />
+    <title>The Daily Over – Cricket Krillion | Daily Cricket Trivia Game</title>
+    <meta
+      name="description"
+      content="The Daily Over is a free daily cricket trivia game, a cricket take on Krillion. Six questions a day, one over: obvious answers score a single, rare answers hit a six. Play today's over."
+    />
+    <link rel="canonical" href="https://the-daily-over.vercel.app/" />
     <meta name="theme-color" content="#121d16" />
-    <meta property="og:title" content="The Daily Over" />
-    <meta property="og:description" content="Six cricket questions a day. Obvious answers score a single, rare ones clear the ropes. How many can you hit?" />
+
     <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:site_name" content="The Daily Over" />
+    <meta property="og:url" content="https://the-daily-over.vercel.app/" />
+    <meta property="og:title" content="The Daily Over – a daily cricket trivia game" />
+    <meta
+      property="og:description"
+      content="Six cricket questions a day. Obvious answers score a single, rare ones clear the ropes. How many can you hit?"
+    />
+    <meta property="og:image" content="https://the-daily-over.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The Daily Over – six balls, one over, find the gaps" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Daily Over – a daily cricket trivia game" />
+    <meta
+      name="twitter:description"
+      content="Six cricket questions a day. Obvious answers score a single, rare ones clear the ropes."
+    />
+    <meta name="twitter:image" content="https://the-daily-over.vercel.app/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "The Daily Over",
+        "alternateName": ["Cricket Krillion", "Daily Over cricket game"],
+        "url": "https://the-daily-over.vercel.app/",
+        "description": "A free daily cricket trivia game. Six questions a day; rarer correct answers score more runs.",
+        "applicationCategory": "GameApplication",
+        "genre": ["Trivia", "Cricket", "Daily puzzle"],
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+
+    <!-- Plain HTML so search engines (and players) can read what the game is without running JavaScript. -->
+    <section class="about" aria-labelledby="about-title">
+      <h2 id="about-title">The Daily Over: a cricket Krillion</h2>
+      <p>
+        <strong>The Daily Over</strong> is a free daily cricket trivia game. Every day there's a new over: six cricket
+        questions, each with lots of correct answers. Like Krillion, the twist is rarity. The obvious answer gets you
+        a single; the answer nobody else thinks of goes for six.
+      </p>
+      <h3>How to play</h3>
+      <ul>
+        <li>Each ball is a question, like "Name a captain who lifted the men's ODI World Cup" or "Name a fielding position".</li>
+        <li>You get 3 seconds to read it, then 25 seconds to type one answer.</li>
+        <li>Rarer correct answers score more: 1, 2, 3, 4 or 6 runs. A perfect over is 36.</li>
+        <li>A wrong answer is a wicket. Running out of time is a dot ball.</li>
+        <li>Not sure how to spell a name? Type it how it sounds and the game asks what you meant.</li>
+        <li>One over a day, the same for everyone. Share your scorecard and compare with friends.</li>
+      </ul>
+      <h3>What's in the questions?</h3>
+      <p>
+        World Cups and the IPL, Test records, grounds, the Laws of cricket, fielding positions, bowling deliveries,
+        batting shots and more, covering Test, ODI and T20 cricket from Bradman to today.
+      </p>
+      <p class="about-note">Inspired by Krillion. The Daily Over is an independent fan project and isn't affiliated with Krillion.</p>
+    </section>
+
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
